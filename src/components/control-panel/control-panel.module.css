@@ -1,0 +1,43 @@
+.controlPanel {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 16px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.search {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search:focus {
+    outline: none;
+    border-color: #646cff;
+}
+
+.sortingButton {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.addButton {
+    padding: 8px 16px;
+    background-color: #646cff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.2s;
+}
+
+.addButton:hover {
+    background-color: #747bff;
+}

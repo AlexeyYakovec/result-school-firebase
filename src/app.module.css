@@ -1,0 +1,64 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.appLoading, .appError {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.5rem;
+}
+
+.appError {
+  color: #d32f2f;
+}
+
+.title {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.todosContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todoItem {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s;
+}
+
+.todoItem:hover {
+  background-color: #f0f0f0;
+}
+
+.todoItem.completed {
+  opacity: 0.7;
+}
+
+.checkbox {
+  margin-right: 15px;
+  transform: scale(1.5);
+  cursor: pointer;
+}
+
+.todoTitle {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.todoItem.completed .todoTitle {
+  text-decoration: line-through;
+  color: #888;
+}
